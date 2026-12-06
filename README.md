@@ -1,6 +1,6 @@
 # Homebrew Tap
 
-Homebrew tap for [OnAir](https://github.com/chaiovercode/on-air) — a macOS menu bar app that keeps your meetings always visible.
+Homebrew tap for [OnAir](https://github.com/Sudo-Sapiens/on-air) — a macOS menu bar app that keeps your meetings always visible.
 
 ## Install
 
