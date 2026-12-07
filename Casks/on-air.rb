@@ -2,10 +2,10 @@ cask "on-air" do
   version "1.0.4"
   sha256 "c488483136532efc69a572e30974ea3ff6661d676476aa0471ed28c5ac3008c4"
 
-  url "https://github.com/Sudo-Sapiens/on-air/releases/download/v#{version}/OnAir.zip"
+  url "https://github.com/sudosapienshq/on-air/releases/download/v#{version}/OnAir.zip"
   name "OnAir"
   desc "Menu bar app that keeps your meetings always visible"
-  homepage "https://github.com/Sudo-Sapiens/on-air"
+  homepage "https://github.com/sudosapienshq/on-air"
 
   depends_on macos: ">= :ventura"
 
@@ -27,7 +27,7 @@ cask "on-air" do
     First launch will ask for calendar access.
     Shortcuts: J to join, T for timeline, F for focus, Cmd+N for new event.
 
-    github.com/Sudo-Sapiens/on-air
+    github.com/sudosapienshq/on-air
 
   EOS
 

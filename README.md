@@ -1,11 +1,11 @@
 # Homebrew Tap
 
-Homebrew tap for [OnAir](https://github.com/Sudo-Sapiens/on-air) — a macOS menu bar app that keeps your meetings always visible.
+Homebrew tap for [OnAir](https://github.com/sudosapienshq/on-air) — a macOS menu bar app that keeps your meetings always visible.
 
 ## Install
 
 ```bash
-brew tap sudo-sapiens/tap
+brew tap sudosapienshq/tap
 brew install --cask on-air
 ```
 
